@@ -78,6 +78,48 @@ Here are some ideas to get you started:
 
 ---
 
+## 🚀 Featured Engineering Projects
+
+### ☁️ DevOps & Cloud Engineering
+
+| Project | Description | Tech Stack |
+|---|---|---|
+| [Medic Lite](https://github.com/Nixk01/medic-lite) | Multi-cloud infrastructure management and monitoring platform (In Progress) | AWS, Azure, React, FastAPI |
+| [Terraform Docker Website](https://github.com/Nixk01/terraform-docker-website) | Infrastructure provisioning and container deployment project | Terraform, Docker |
+| [Kubernetes Labs](https://github.com/Nixk01/K8s) | Hands-on Kubernetes practice | Kubernetes, Shell |
+| [Azure Deployment Lab](https://github.com/Nixk01/skills-deploy-to-azure) | Azure deployment learning repository | Azure, GitHub Actions |
+| [CI/CD Automation Lab](https://github.com/Nixk01/Test2) | CI workflow implementation exercise | GitHub Actions |
+| [Jenkins Project](https://github.com/Nixk01/Pytst) | Jenkins automation practice | Jenkins, Python |
+
+### 🤖 AI & Forward Deployed Engineering
+
+| Project | Description |
+|---|---|
+| [AgentOS](https://github.com/Nixk01/AgentOS) | Open-source fork focused on context intelligence for AI agents |
+| [AI Split Bill](https://github.com/Nixk01/ai-split-bill) | AI-oriented bill-splitting project |
+
+### 🏆 Hackathons & Innovation
+
+| Project | Description |
+|---|---|
+| [CivicOps Mumbai](https://github.com/Nixk01/civicops-mumbai) | Claude Impact Lab 2026 — civic issue tracking and public spending accountability |
+| [Paisa Wapas](https://github.com/Nixk01/paisa-wapas) | Team Akshar — fintech innovation project |
+| [IIT Bombay Hackathon](https://github.com/Nixk01/SFA) | IIT Bombay hackathon project |
+
+### 🎮 Personal Portfolio
+
+[Arcade Portfolio](https://github.com/Nixk01/arcade-portfolio) — Retro arcade-themed DevOps engineering portfolio.
+
+### 🔨 Currently Building
+
+- Medic Lite — GeeksforGeeks × OpenAI Build with Codex Challenge
+- Cloud infrastructure and DevOps automation projects
+- Agentic AI and LLM-powered applications
+
+[![Explore My Repositories](https://img.shields.io/badge/Explore_All_Repositories-181717?style=for-the-badge&logo=github)](https://github.com/Nixk01?tab=repositories)
+
+---
+
 ## 🎯 Currently Focused On
 
 - Cloud Infrastructure & Automation
