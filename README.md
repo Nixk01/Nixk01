@@ -120,6 +120,43 @@ Here are some ideas to get you started:
 
 ---
 
+---
+
+## 🎓 Certifications & Credentials
+
+![Azure](https://img.shields.io/badge/Microsoft-AZ--900-0078D4?style=for-the-badge)
+![Solace](https://img.shields.io/badge/Solace-Developer_Practitioner-00A878?style=for-the-badge)
+![EDA](https://img.shields.io/badge/Solace-EDA_Practitioner-00A878?style=for-the-badge)
+![AWS](https://img.shields.io/badge/AWS-Learning_Badges-FF9900?style=for-the-badge)
+
+- Microsoft Certified: Azure Fundamentals (AZ-900)
+- Solace Certified Developer Practitioner
+- Event-Driven Architecture Practitioner
+- AWS Learning Badges — Compute, Storage & Serverless
+
+## 🏆 Hackathons & Achievements
+
+| Event | Achievement |
+|---|---|
+| Claude Impact Lab Mumbai 2026 | Top 6 — Team 12 |
+| IIT Bombay EdTech Hackathon | 7th Rank |
+| Apscript Hackathon | 3rd Rank |
+| Paytm AI Hackathon | Participant |
+| GeeksforGeeks × OpenAI Build with Codex | Medic Lite — In Progress |
+| CII State-Level Debate | Representative |
+
+## 🌐 Community & Open Source
+
+- Claude Community & Claude Impact Lab
+- Google Developer Groups & DevFest Mumbai
+- Open-source collaboration and Agentic AI exploration
+- Creative Team Member — Aarey Forest Volunteer
+- Creative Core Member & Event Host — BAM Book Group (B3C)
+- Youth Volunteer — HariPrabodham
+
+---
+
+
 ## 🎯 Currently Focused On
 
 - Cloud Infrastructure & Automation
