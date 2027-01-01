@@ -124,15 +124,39 @@ Here are some ideas to get you started:
 
 ## 🎓 Certifications & Credentials
 
-![Azure](https://img.shields.io/badge/Microsoft-AZ--900-0078D4?style=for-the-badge)
-![Solace](https://img.shields.io/badge/Solace-Developer_Practitioner-00A878?style=for-the-badge)
-![EDA](https://img.shields.io/badge/Solace-EDA_Practitioner-00A878?style=for-the-badge)
-![AWS](https://img.shields.io/badge/AWS-Learning_Badges-FF9900?style=for-the-badge)
+### Microsoft Certification
 
-- Microsoft Certified: Azure Fundamentals (AZ-900)
-- Solace Certified Developer Practitioner
-- Event-Driven Architecture Practitioner
-- AWS Learning Badges — Compute, Storage & Serverless
+<a href="https://www.credly.com/badges/c85c6f4f-dcda-49a8-967d-d79d64aa3271"><img src="https://images.credly.com/images/be8fcaeb-c769-4858-b567-ffaaa73ce8cf/image.png" alt="Microsoft Certified: Azure Fundamentals (AZ-900)" width="100" /></a>
+
+[Microsoft Certified: Azure Fundamentals (AZ-900)](https://www.credly.com/badges/c85c6f4f-dcda-49a8-967d-d79d64aa3271)
+
+### AWS Educate — Training Badges
+
+<p><a href="https://www.credly.com/badges/a1287c6c-c04b-4de7-a6e9-13ae3cff4eea"><img src="https://images.credly.com/images/7b08cc0e-064b-407d-b70e-323509c3e474/blob" alt="AWS Educate Compute" width="100" /></a>
+<a href="https://www.credly.com/badges/ea65a1d9-87d2-45b8-aa70-ab4a1775f825"><img src="https://images.credly.com/images/3b1b42e6-dfc2-492b-90df-8058096cb93d/blob" alt="AWS Educate Storage" width="100" /></a>
+<a href="https://www.credly.com/badges/e4cbbcde-1cee-46ac-98c6-4f482712745c"><img src="https://images.credly.com/images/25108813-2dd7-45f7-8158-65689b8526b5/blob" alt="AWS Educate Serverless" width="100" /></a>
+<a href="https://www.credly.com/badges/de96b1b2-3c2b-412d-8076-4240116ac7e0"><img src="https://images.credly.com/images/247efe36-9fa6-4209-ad56-0fd522283872/blob" alt="AWS Educate Machine Learning Foundations" width="100" /></a></p>
+
+[AWS Educate Compute](https://www.credly.com/badges/a1287c6c-c04b-4de7-a6e9-13ae3cff4eea) · [AWS Educate Storage](https://www.credly.com/badges/ea65a1d9-87d2-45b8-aa70-ab4a1775f825) · [AWS Educate Serverless](https://www.credly.com/badges/e4cbbcde-1cee-46ac-98c6-4f482712745c) · [AWS Educate Machine Learning Foundations](https://www.credly.com/badges/de96b1b2-3c2b-412d-8076-4240116ac7e0)
+
+### Solace — Previously Earned Certifications (Expired)
+
+<p><a href="https://www.credly.com/badges/41357e89-24d5-4acc-8c2e-ba295cbf920f"><img src="https://images.credly.com/images/672d4a43-8b88-4243-a9df-ca454008b93f/blob" alt="Solace Developer Practitioner (Level 1) — expired April 30, 2026" width="100" /></a>
+<a href="https://www.credly.com/badges/5fe02f29-a27d-4a22-af9e-81727458d288"><img src="https://images.credly.com/images/72ff78b7-9658-4faf-9396-d136a0b048d1/blob" alt="Solace Solutions Consultant — expired May 1, 2026" width="100" /></a>
+<a href="https://www.credly.com/badges/ba8e25f9-88b0-47a2-ac0d-e91e9bca229d"><img src="https://images.credly.com/images/1a963004-821f-4186-b272-d1a3bdafbc00/blob" alt="Solace Event Driven Architecture Practitioner — expired May 4, 2026" width="100" /></a></p>
+
+- [Solace Developer Practitioner (Level 1) — expired April 30, 2026](https://www.credly.com/badges/41357e89-24d5-4acc-8c2e-ba295cbf920f)
+- [Solace Solutions Consultant — expired May 1, 2026](https://www.credly.com/badges/5fe02f29-a27d-4a22-af9e-81727458d288)
+- [Solace Event Driven Architecture Practitioner — expired May 4, 2026](https://www.credly.com/badges/ba8e25f9-88b0-47a2-ac0d-e91e9bca229d)
+
+[View all credentials on Credly](https://www.credly.com/users/nikunj-jadhav.a36a9d70/badges/credly)
+
+### FDE Skill Assessment
+
+<img src="assets/fde-contender.webp" width="96" alt="FDE Collective by Lyzr — Contender badge, cropped from assessment report" />
+
+**Contender — FDE Collective by Lyzr** (December 2026)  
+Assessment: 450/1,000 · Guardrails: 100/100
 
 ## 🏆 Hackathons & Achievements
 
