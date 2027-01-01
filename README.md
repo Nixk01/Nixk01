@@ -156,7 +156,6 @@ Here are some ideas to get you started:
 
 ---
 
-
 ## 🎯 Currently Focused On
 
 - Cloud Infrastructure & Automation
@@ -164,6 +163,27 @@ Here are some ideas to get you started:
 - DevSecOps & GitOps
 - AI Engineering & Agentic Workflows
 - Building production-oriented engineering projects
+
+---
+
+## 📊 GitHub Statistics & Activity
+
+<p align="center">
+  <img width="48%" src="https://github-stats-extended.vercel.app/api?username=Nixk01&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
+  <img width="48%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Nixk01&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+</p>
+
+### 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Nixk01&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+</p>
+
+### 📈 Contribution Activity
+
+[![GitHub Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Nixk01&theme=tokyo-night&hide_border=true)](https://github.com/Nixk01)
+
+---
 
 ## 🤝 Let's Connect
 
